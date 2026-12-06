@@ -6,7 +6,7 @@
 
 ### About me
 
-- B.Tech Electronics (VLSI Design) student at VIT
+- B.Tech Electronics student at VIT
 - Java Spring Boot backend intern at Solvitron Technologies (Apr - Jun 2026)
 - Building backend systems with Java, Spring Boot and PostgreSQL
 - Currently building [BIDDA](https://github.com/Humd30/BIDDA), an online auction platform with live bidding
